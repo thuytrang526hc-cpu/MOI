@@ -1,0 +1,6 @@
+{
+  "name": "Biệt Đội Nhí Khám Phá Năng Lượng",
+  "description": "Ứng dụng học tập tương tác Khoa học lớp 4 – Bài 14: Ôn tập chủ đề Năng lượng (Ánh sáng – Âm thanh – Nhiệt) với sơ đồ tư duy, mô phỏng thí nghiệm 3D trực quan, đấu trường tri thức và chế độ giáo viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
